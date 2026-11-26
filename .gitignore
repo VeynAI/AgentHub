@@ -1,0 +1,9 @@
+.DS_Store
+*.zip
+*.dmg
+*.exe
+*.p8
+*.p12
+*.pem
+Secrets/
+build/

@@ -1,0 +1,4 @@
+01861cef7ddf2efb677f036f2485dc5c7cd188baf606cc20ddac0c1bf09741b5  AgentHub-Windows-2026-11-18-182618-Setup.exe
+baa471ce176e554ad683fe3915b23cc04820c53c0e138227928d6f459456be31  AgentHub-Windows-2026-11-18-182618.zip
+c7a6baccaaaf8314ae72fca6408ef35691fb97e21802211b724045fe67c03f9e  agenthub_macos_1.0.0_build4_universal.zip
+81e41512d1d5b63e7cc6310ae2aeb2609a4444638968d60ca9b36e26f3f8de40  third_party_notices.zip
