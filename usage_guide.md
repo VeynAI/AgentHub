@@ -16,7 +16,7 @@ No AgentHub username or password is required. iCloud features use the user's own
 ## Windows desktop app
 
 - Tested on Windows 11 x64. Run `AgentHub-Windows-2026-11-18-182618-Setup.exe` for a per-user installation, or extract the complete ZIP and open `AgentHub.exe`. Keep the bundled DLLs alongside the app.
-- No Swift compiler is required to run the package. The UI uses .NET Framework 4.8, and native runtime DLLs are bundled. A fresh Windows environment still needs verification.
+- No Swift compiler is required to run the package. The UI uses .NET Framework 4.8, and native runtime DLLs are bundled. A clean Windows environment was not independently tested in this release check.
 - Closing the dashboard leaves it in the tray. Reopen it from Start or the tray icon. Use Settings → Quit AgentHub to stop the app and collector.
 - Configure agents in Settings. Hooks, startup, optional provider requests and cloud sync are opt-in. Installation does not enable them automatically.
 - iCloud Sign In opens Apple's authentication page. This package is configured for Production; the bundled application token is not a user's Apple Account session. User credentials are stored separately by Windows, not shipped in the package.
@@ -26,7 +26,9 @@ No AgentHub username or password is required. iCloud features use the user's own
 
 The public release is a preview. Mac signature/notarization/stapling/Gatekeeper checks pass. Windows assets match the previously validated desktop build, and all 151 ZIP payload entries match its SHA-256 manifest. Local Windows collection, installation upgrade, refresh, window relaunch and collector cleanup were checked on the development PC.
 
-Fresh-user setup, fresh-account iCloud pairing, real Windows-to-iPhone Production sync, clean-Windows runtime coverage, Intel Mac runtime, and Watch background timing are not established by these checks. Public downloads do not imply App Store review approval.
+On November 26, 2026, the developer confirmed personally verifying pairing and normal usage. The publication check did not repeat full end-to-end testing. Clean-Windows runtime coverage, Intel Mac runtime, and Watch background timing were not independently tested in this pass.
+
+The iOS and native macOS viewers, version 1.0.0 (build 4), were submitted to App Store review on November 26, 2026 and are Waiting for Review. They remain configured for manual release after approval. Public downloads do not imply App Store review approval.
 
 ## Verify your download
 
