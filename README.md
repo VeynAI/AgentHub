@@ -2,7 +2,7 @@
 
 在 Mac 和 Windows 上查看编码 Agent 的使用额度、活动状态和更新时间。
 
-**[下载安装包](https://github.com/JeremyCruzFang/AgentHub/releases/tag/v1.0.0-preview.1)** · [English guide](usage_guide.md) · [隐私政策](https://agenthub-support.pages.dev/privacy)
+**[下载 Mac DMG](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg)** · **[全部安装包](https://github.com/JeremyCruzFang/AgentHub/releases/tag/v1.0.0-preview.1)** · [English guide](usage_guide.md) · [隐私政策](https://agenthub-support.pages.dev/privacy)
 
 本仓库公开安装包、使用说明和第三方许可说明。AgentHub 应用源码不在此仓库中。
 
@@ -10,7 +10,8 @@
 
 | 平台 | 文件 | 适用范围 |
 | --- | --- | --- |
-| macOS | `agenthub_macos_1.0.0_build4_universal.zip` | macOS 14 或更新版本，Apple 芯片与 Intel；包含采集器、菜单栏界面和 Widget |
+| macOS | [`agenthub_macos_1.0.0_build4_universal.dmg`](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg) | macOS 14 或更新版本，支持 Apple 芯片与 Intel。包含采集器、菜单栏界面和小组件 |
+| macOS | `agenthub_macos_1.0.0_build4_universal.zip` | 同一构建的 ZIP 压缩包 |
 | Windows | `AgentHub-Windows-2026-11-18-182618-Setup.exe` | Windows 11 x64；当前用户安装程序 |
 | Windows | `AgentHub-Windows-2026-11-18-182618.zip` | 同一 Windows 桌面版的解压运行包；保留所有 DLL |
 
@@ -18,14 +19,14 @@ GitHub 自动生成的 **Source code** 附件只包含此公开仓库的文档�
 
 ## Mac 安装与连接
 
-1. 下载并解压 macOS ZIP，将 `AgentHub.app` 放入 Applications。若已有旧版本，先退出旧版并保留其备份。
+1. 打开 DMG，将 `AgentHub.app` 拖到 Applications，然后推出磁盘映像。如果选择 ZIP，先解压再拖入 Applications。若已有旧版本，先退出旧版并保留其备份。
 2. 打开 AgentHub，从菜单栏进入 Settings，选择这台 Mac 上已安装的 Agent。
 3. 部分额度可以从本地日志读取；精确的 Running/Idle 状态需要在 App 内审阅并启用对应 Hook。
 4. 如需连接 iPhone/iPad，在 Mac 登录 iCloud，打开 Settings → General → Connect iPhone，使用移动端扫描二维码或打开分享链接。保持采集器运行并联网。
 
-Mac 下载包是 **采集器**；App Store/TestFlight 中的 **AgentHub Mac** 是单独的沙盒查看器，需要同一台 Mac 上的采集器提供数据。移动端也需要单独安装；本次 GitHub Release 不提供 iOS、Watch 或 Mac App Store 安装包。
+Mac 下载包包含 **AgentHub** 采集器，可直接使用菜单栏、小组件及 iPhone 配对。单独的 **AgentHub Mac** 查看器依赖这台 Mac 上的采集器。移动端需单独安装。
 
-Mac 包使用 Developer ID 签名，已通过 Apple 公证并附带公证票据。不需要关闭 Gatekeeper 或 SIP。
+DMG 和 ZIP 中的 `AgentHub.app` 均使用 Developer ID 签名，已通过 Apple 公证并附带票据。DMG 容器本身未另行签名或公证，可用 SHA-256 核验下载文件。
 
 ## Windows 安装与使用
 
@@ -45,7 +46,7 @@ Windows 安装包尚无 Authenticode 发布者签名，系统可能提示未知�
 - 配对和正常使用已由开发者个人验收；本次发布检查没有重复进行完整端到端测试。
 - 干净 Windows 环境、Intel Mac 运行及 Watch 后台刷新时序未在本次发布检查中独立验证。窗口及 Widget 的更新时间受系统调度和上游数据影响。
 
-iOS 与原生 macOS 查看器的 1.0.0（build 4）已于 2026 年 11 月 26 日提交 App Store，当前为“等待审核”。审核通过后采用手动发布；公开下载安装包不代表 App Store 已批准。
+截至 2026 年 11 月 27 日，移动版 **AgentHub: Agent Monitor** 1.0.0（构建 4）在 App Store 等待审核。开发者已撤回独立查看器 **AgentHub Mac** 1.0.0 的 Mac App Store 提交。
 
 ## 卸载与支持
 

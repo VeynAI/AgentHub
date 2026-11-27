@@ -5,11 +5,11 @@ Download the platform-specific assets from [v1.0.0-preview.1](https://github.com
 ## macOS collector
 
 - Requires macOS 14 or later. The app and embedded helper are universal Apple silicon/Intel binaries.
-- Download `agenthub_macos_1.0.0_build4_universal.zip`, extract it, and move `AgentHub.app` into Applications. Quit an existing copy first and retain a backup if replacing it.
+- Open the [Mac DMG](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg), drag `AgentHub.app` to Applications, then eject the mounted volume. You can also extract `agenthub_macos_1.0.0_build4_universal.zip` and move the same app into Applications. Quit an existing copy first and retain a backup if replacing it.
 - Open the app, then open Settings from its menu bar item and select installed agents. Read-only local data can be shown without connecting hooks. Exact task activity requires explicitly enabling the relevant integration after reviewing its configuration changes.
 - For iPhone/iPad pairing, sign into iCloud on the Mac, choose Settings → General → Connect iPhone, then scan the QR code or open the sharing link in the mobile app. Leave the collector running and online. This build uses Production CloudKit.
-- The native **AgentHub Mac** App Store/TestFlight app is a separate sandboxed viewer. Install and run the collector on the same Mac; the viewer reads its shared snapshot automatically. This download is the collector, not the sandboxed viewer.
-- Build 4 uses neutral system-symbol agent tiles. It is Developer ID signed, notarized by Apple, and has a valid stapled ticket. Do not disable Gatekeeper or SIP.
+- The collector provides the menu bar, widgets and mobile pairing. The separate **AgentHub Mac** sandboxed viewer reads snapshots from the running collector on the same Mac.
+- The app in both downloads is Developer ID signed and Apple-notarized, with a stapled ticket. The DMG container has no separate signature or notarization ticket. Use the published SHA-256 to verify the disk image.
 
 No AgentHub username or password is required. iCloud features use the user's own Apple Account. A private sharing link grants access to shared usage/status; keep it private and use Stop Sharing in the collector to revoke it.
 
@@ -28,14 +28,14 @@ The public release is a preview. Mac signature/notarization/stapling/Gatekeeper 
 
 On November 26, 2026, the developer confirmed personally verifying pairing and normal usage. The publication check did not repeat full end-to-end testing. Clean-Windows runtime coverage, Intel Mac runtime, and Watch background timing were not independently tested in this pass.
 
-The iOS and native macOS viewers, version 1.0.0 (build 4), were submitted to App Store review on November 26, 2026 and are Waiting for Review. They remain configured for manual release after approval. Public downloads do not imply App Store review approval.
+On November 27, 2026, the developer withdrew the separate AgentHub Mac viewer from Mac App Store review. The mobile AgentHub: Agent Monitor 1.0.0 (build 4) submission was still Waiting for Review after the withdrawal.
 
 ## Verify your download
 
 Download `SHA256SUMS.txt` from the same release. On macOS:
 
 ```sh
-shasum -a 256 agenthub_macos_1.0.0_build4_universal.zip
+shasum -a 256 agenthub_macos_1.0.0_build4_universal.dmg
 ```
 
 On Windows PowerShell:
