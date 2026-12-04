@@ -1,11 +1,11 @@
 # AgentHub installation guide
 
-Download the platform-specific assets from [v1.0.0-preview.1](https://github.com/JeremyCruzFang/AgentHub/releases/tag/v1.0.0-preview.1). This repository distributes binaries and documentation; the application source is not published here. GitHub's generated source archives contain documentation only.
+Download the Mac collector from [v1.0.1-preview.2](https://github.com/VeynAI/AgentHub/releases/tag/v1.0.1-preview.2) and the Windows app from [v1.0.0-preview.1](https://github.com/VeynAI/AgentHub/releases/tag/v1.0.0-preview.1). This repository distributes binaries and documentation; the application source is not published here. GitHub's generated source archives contain documentation only.
 
 ## macOS collector
 
 - Requires macOS 14 or later. The app and embedded helper are universal Apple silicon/Intel binaries.
-- Open the [Mac DMG](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg), drag `AgentHub.app` to Applications, then eject the mounted volume. You can also extract `agenthub_macos_1.0.0_build4_universal.zip` and move the same app into Applications. Quit an existing copy first and retain a backup if replacing it.
+- Open the [Mac DMG](https://github.com/VeynAI/AgentHub/releases/download/v1.0.1-preview.2/agenthub_macos_1.0.1_build6_universal.dmg), drag `AgentHub.app` to Applications, then eject the mounted volume. You can also extract `agenthub_macos_1.0.1_build6_universal.zip` and move the same app into Applications. Quit an existing copy first and retain a backup if replacing it.
 - Open the app, then open Settings from its menu bar item and select installed agents. Read-only local data can be shown without connecting hooks. Exact task activity requires explicitly enabling the relevant integration after reviewing its configuration changes.
 - For iPhone/iPad pairing, sign into iCloud on the Mac, choose Settings → General → Connect iPhone, then scan the QR code or open the sharing link in the mobile app. Leave the collector running and online. This build uses Production CloudKit.
 - The collector provides the menu bar, widgets and mobile pairing. The separate **AgentHub Mac** sandboxed viewer reads snapshots from the running collector on the same Mac.
@@ -28,14 +28,14 @@ The public release is a preview. Mac signature/notarization/stapling/Gatekeeper 
 
 On November 26, 2026, the developer confirmed personally verifying pairing and normal usage. The publication check did not repeat full end-to-end testing. Clean-Windows runtime coverage, Intel Mac runtime, and Watch background timing were not independently tested in this pass.
 
-On November 27, 2026, the developer withdrew the separate AgentHub Mac viewer from Mac App Store review. The mobile AgentHub: Agent Monitor 1.0.0 (build 4) submission was still Waiting for Review after the withdrawal.
+Mac collector 1.0.1 (6), released December 4, 2026: you choose which agents to show (none are preselected), Antigravity is supported, each agent can be connected by subscription or API key, and the iPhone shows each agent's real app icon. The mobile AgentHub: Agent Monitor 1.0.0 is on the App Store; 1.0.1 has been submitted for review. The Windows app is still the November 18 build.
 
 ## Verify your download
 
 Download `SHA256SUMS.txt` from the same release. On macOS:
 
 ```sh
-shasum -a 256 agenthub_macos_1.0.0_build4_universal.dmg
+shasum -a 256 agenthub_macos_1.0.1_build6_universal.dmg
 ```
 
 On Windows PowerShell:
@@ -52,4 +52,4 @@ First disconnect any hooks you enabled, turn off startup if enabled, stop sharin
 
 ## Privacy and support
 
-Read the [privacy policy](https://agenthub-support.pages.dev/privacy). Open a [GitHub issue](https://github.com/JeremyCruzFang/AgentHub/issues) with app/system versions, reproduction steps and redacted screenshots. Never post credentials, private sharing links, QR codes, or coding-session logs.
+Read the [privacy policy](https://agenthub-support.pages.dev/privacy). Open a [GitHub issue](https://github.com/VeynAI/AgentHub/issues) with app/system versions, reproduction steps and redacted screenshots. Never post credentials, private sharing links, QR codes, or coding-session logs.

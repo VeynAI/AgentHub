@@ -2,7 +2,7 @@
 
 在 Mac 和 Windows 上查看编码 Agent 的使用额度、活动状态和更新时间。
 
-**[下载 Mac DMG](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg)** · **[全部安装包](https://github.com/JeremyCruzFang/AgentHub/releases/tag/v1.0.0-preview.1)** · [English guide](usage_guide.md) · [隐私政策](https://agenthub-support.pages.dev/privacy)
+**[下载 Mac DMG](https://github.com/VeynAI/AgentHub/releases/download/v1.0.1-preview.2/agenthub_macos_1.0.1_build6_universal.dmg)** · **[Mac 安装包](https://github.com/VeynAI/AgentHub/releases/tag/v1.0.1-preview.2)** · [Windows 安装包](https://github.com/VeynAI/AgentHub/releases/tag/v1.0.0-preview.1) · [English guide](usage_guide.md) · [隐私政策](https://agenthub-support.pages.dev/privacy)
 
 本仓库公开安装包、使用说明和第三方许可说明。AgentHub 应用源码不在此仓库中。
 
@@ -10,8 +10,8 @@
 
 | 平台 | 文件 | 适用范围 |
 | --- | --- | --- |
-| macOS | [`agenthub_macos_1.0.0_build4_universal.dmg`](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg) | macOS 14 或更新版本，支持 Apple 芯片与 Intel。包含采集器、菜单栏界面和小组件 |
-| macOS | `agenthub_macos_1.0.0_build4_universal.zip` | 同一构建的 ZIP 压缩包 |
+| macOS | [`agenthub_macos_1.0.1_build6_universal.dmg`](https://github.com/VeynAI/AgentHub/releases/download/v1.0.1-preview.2/agenthub_macos_1.0.1_build6_universal.dmg) | macOS 14 或更新版本，支持 Apple 芯片与 Intel。包含采集器、菜单栏界面和小组件 |
+| macOS | `agenthub_macos_1.0.1_build6_universal.zip` | 同一构建的 ZIP 压缩包 |
 | Windows | `AgentHub-Windows-2026-11-18-182618-Setup.exe` | Windows 11 x64；当前用户安装程序 |
 | Windows | `AgentHub-Windows-2026-11-18-182618.zip` | 同一 Windows 桌面版的解压运行包；保留所有 DLL |
 
@@ -46,7 +46,7 @@ Windows 安装包尚无 Authenticode 发布者签名，系统可能提示未知�
 - 配对和正常使用已由开发者个人验收；本次发布检查没有重复进行完整端到端测试。
 - 干净 Windows 环境、Intel Mac 运行及 Watch 后台刷新时序未在本次发布检查中独立验证。窗口及 Widget 的更新时间受系统调度和上游数据影响。
 
-截至 2026 年 11 月 27 日，移动版 **AgentHub: Agent Monitor** 1.0.0（构建 4）在 App Store 等待审核。开发者已撤回独立查看器 **AgentHub Mac** 1.0.0 的 Mac App Store 提交。
+Mac 采集器 1.0.1（构建 6）于 2026 年 12 月 4 日发布：可自选显示的 Agent（不再预设）、新增 Antigravity、每个 Agent 可按订阅或 API Key 连接、在 iPhone 上显示各 Agent 的真实图标。移动版 **AgentHub: Agent Monitor** 1.0.0 已在 App Store 上架，1.0.1 已提交审核。Windows 版仍为 2026-11-18 构建。
 
 ## 卸载与支持
 
@@ -54,4 +54,4 @@ Mac：先在 Settings 断开已连接的 Hooks、停止分享并退出 App，再
 
 Windows：先在应用中断开已连接的 Hooks、关闭开机启动并退出，然后从 Windows Settings 卸载。用户配置和凭据会保留，升级时保留的旧安装目录也不会自动删除。
 
-问题可通过 [Issues](https://github.com/JeremyCruzFang/AgentHub/issues) 提交。请附版本号、系统版本、操作步骤与经过遮盖的截图；不要公开 API Key、密码、分享链接/二维码或编码会话日志。
+问题可通过 [Issues](https://github.com/VeynAI/AgentHub/issues) 提交。请附版本号、系统版本、操作步骤与经过遮盖的截图；不要公开 API Key、密码、分享链接/二维码或编码会话日志。

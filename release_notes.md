@@ -1,19 +1,26 @@
-# AgentHub 1.0.0 Preview 1 — macOS and Windows
+# AgentHub 1.0.1 Preview 2 — macOS collector
 
-First public binary downloads for the AgentHub macOS collector and Windows desktop app.
+Mac collector 1.0.1 (build 6), paired with the AgentHub: Agent Monitor 1.0.1 iPhone, iPad and Apple Watch update.
 
 | Download | Build | Platform |
 | --- | --- | --- |
-| [Download the Mac DMG](https://github.com/JeremyCruzFang/AgentHub/releases/download/v1.0.0-preview.1/agenthub_macos_1.0.0_build4_universal.dmg) | 1.0.0 (4) | macOS 14+, Apple silicon / Intel |
-| `agenthub_macos_1.0.0_build4_universal.zip` | 1.0.0 (4) | macOS 14+, Apple silicon / Intel |
-| `AgentHub-Windows-2026-11-18-182618-Setup.exe` | 2026-11-18 182618 | Windows 11 x64, per-user installer |
-| `AgentHub-Windows-2026-11-18-182618.zip` | same Windows build | Extract-and-run package |
+| [Download the Mac DMG](https://github.com/VeynAI/AgentHub/releases/download/v1.0.1-preview.2/agenthub_macos_1.0.1_build6_universal.dmg) | 1.0.1 (6) | macOS 14+, Apple silicon / Intel |
+| `agenthub_macos_1.0.1_build6_universal.zip` | 1.0.1 (6) | macOS 14+, Apple silicon / Intel |
 
-**[安装说明 / Installation guide](https://github.com/JeremyCruzFang/AgentHub#readme)** · [English](https://github.com/JeremyCruzFang/AgentHub/blob/main/usage_guide.md)
+**[安装说明 / Installation guide](https://github.com/VeynAI/AgentHub#readme)** · [English](https://github.com/VeynAI/AgentHub/blob/main/usage_guide.md)
 
-- The macOS app in the DMG and ZIP has a verified Developer ID signature, stapled notarization ticket and Production CloudKit entitlement. Gatekeeper accepted the copy installed from the public DMG. The DMG container has no separate signature or notarization ticket.
-- Windows: both file hashes match the recorded desktop build; all 151 ZIP manifest entries verified. This package is configured for Production CloudKit. The installer has no Authenticode publisher signature.
-- Local Windows collection, refresh, relaunch, upgrade and collector cleanup have been exercised on the development PC. On November 26, 2026, the developer confirmed personally verifying pairing and normal usage. Full end-to-end testing was not repeated during publication; clean-Windows, Intel Mac runtime and Watch background timing were not independently tested in this pass. This download remains marked **pre-release**.
-- On November 27, 2026, the developer withdrew the separate AgentHub Mac viewer from Mac App Store review. The mobile AgentHub: Agent Monitor 1.0.0 (build 4) submission was still **Waiting for Review** after the withdrawal.
-- The macOS download includes the collector. The separate sandboxed Mac viewer and iOS/Watch companion apps are not bundled here. GitHub's automatic source archives contain this documentation repository, not application source.
-- Download `SHA256SUMS.txt` and `third_party_notices.zip` alongside the selected package. Application source, user configuration, account sessions, signing keys and development logs are not part of this public repository.
+## What's new
+
+- Choose which agents appear. Nothing is preselected; existing users keep their list.
+- Antigravity is supported, alongside Claude Code, Codex, DeepSeek Harness, Kimi Code, ZCode and WorkBuddy.
+- Connect each agent by subscription or API key. API-key mode shows the balance where the provider offers one (DeepSeek, Moonshot/Kimi); keys stay in this Mac's Keychain.
+- Agent icons are taken from the apps installed on this Mac and synced to iPhone, iPad and Apple Watch through your iCloud.
+- Widgets fill the card when one or two agents are shown.
+- Custom agents were removed.
+
+## Verification
+
+- The app in the DMG and ZIP is Developer ID signed with hardened runtime, Apple-notarized and stapled, universal (Apple silicon and Intel), with the Production CloudKit entitlement. Gatekeeper accepted the app from the mounted DMG. The DMG container itself has no separate signature or notarization ticket.
+- 109 shared-core tests passed. Intel runtime, a clean second Mac and Watch background timing were not tested for this release; it remains marked **pre-release**.
+- Windows is unchanged: use [v1.0.0-preview.1](https://github.com/VeynAI/AgentHub/releases/tag/v1.0.0-preview.1).
+- Download `SHA256SUMS.txt` and `third_party_notices.zip` alongside the package. Application source, user configuration, account sessions, signing keys and development logs are not part of this repository.
